@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Latros: a caring companion for every elderly heart</title>
+<meta name="claude:search" content="Landing page for Latros, a smart pill dispenser for elders. White and red gradient design with a spinning 3D model, reports on medicine non-adherence, who it is for, why Latros, how it works, what makes it different, Basic and Premium plans and an FAQ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<header id="nav">
+  <a class="brand" href="#top"><span class="dot"></span>LATROS</a>
+  <button id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  <nav id="links">
+    <a href="#top">Home</a>
+    <a href="#problem">The problem</a>
+    <a href="#for">Who it's for</a>
+    <a href="#peers">Peer network</a>
+    <a href="#why">Why Latros</a>
+    <a href="#how">How it works</a>
+    <a href="#different">Why we're different</a>
+    <a href="#pricing">Plans</a>
+    <a href="#faq">FAQs</a>
+  </nav>
+  <p class="side-note">Caring for you, one dose at a time.</p>
+  <a class="btn small" href="#contact">Get early access</a>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="aud" role="tablist"><button class="on" data-aud="p">For Patient</button><button data-aud="c">For Caregiver</button></div>
+      <h1>Never <span id="rot" class="grad">miss a dose.</span></h1>
+      <p class="lead" id="lead"></p>
+      <div class="cta-row">
+        <a class="btn" href="#contact">Request a demo</a>
+        <a class="btn ghost" href="#how">See how it works</a>
+      </div>
+      <ul class="badges">
+        <li><b>16</b> drawers, one for every dose</li>
+        <li><b>Multi-language</b> Latros app</li>
+        <li><b>Rs 299</b> a month, from</li>
+      </ul>
+    </div>
+    <div class="hero-stage">
+      <div class="orb"></div>
+      <div id="model" aria-label="Interactive 3D model of the Latros pill dispenser"></div>
+      <div class="status s-ok"><em>Dad's Latros</em><b>Dose taken</b><span>10:30 AM · morning tablets</span></div>
+      <div class="status s-miss"><em>Mom's Latros</em><b>Dose missed</b><span>9:30 PM · family alerted</span></div>
+      
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Half of long-term patients skip doses</span><span>A beep is not a check</span><span>Reminders are not results</span><span>Nobody should be forgotten</span><span>Lonely elders deserve a circle</span>
+  <span>Half of long-term patients skip doses</span><span>A beep is not a check</span><span>Reminders are not results</span><span>Nobody should be forgotten</span><span>Lonely elders deserve a circle</span>
+</div></div>
+
+<section id="problem" class="sec">
+  <div class="wrap">
+    <p class="eyebrow reveal">What the reports say</p>
+    <h2 class="reveal">Missed doses are common. And quiet.</h2>
+    <p class="sub reveal">Nobody notices a missed tablet until it becomes an emergency. The numbers below come from published studies and reports.</p>
+    <div class="stats">
+      <article class="stat reveal"><div class="num"><span data-count="50">0</span>%</div><p>of patients with chronic disease take their medicine as prescribed, on average, in developed countries. It is lower in developing countries.</p><a href="https://www.who.int/news/item/01-07-2003-failure-to-take-prescribed-medicine-for-chronic-diseases-is-a-massive-world-wide-problem" target="_blank" rel="noopener">WHO, 2003</a></article>
+      <article class="stat reveal"><div class="num"><span data-count="55.6" data-dec="1">0</span>%</div><p>of rural elders with both hypertension and diabetes in Udupi, Karnataka were non-adherent to their medicines.</p><a href="https://www.pubmed.gov/37465058/" target="_blank" rel="noopener">Patient Preference and Adherence, 2023</a></article>
+      <article class="stat reveal"><div class="num">1 in <span data-count="3">0</span></div><p>patients with chronic conditions in rural Puducherry did not take their medicines. Older age and female gender were linked to non-adherence.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6436260" target="_blank" rel="noopener">J Family Med Prim Care, 2019</a></article>
+      <article class="stat reveal"><div class="num"><span data-count="36">0</span>%</div><p>of Indian adults aged 60 and above report feeling lonely.</p><span class="src">LASI, IIPS (n = 31,902)</span></article>
+    </div>
+    <blockquote class="quote reveal">
+      <p>"Poor adherence is the primary reason for not achieving the full health benefits medicines can provide to patients."</p>
+      <cite>Dr Derek Yach, WHO</cite>
+    </blockquote>
+    <div class="elders reveal">
+      <div><b data-count="149">0</b> million<small>elders in India today</small></div>
+      <div class="arrow">→</div>
+      <div><b data-count="347">0</b> million<small>by 2050</small></div>
+      <span class="src">UNFPA</span>
+    </div>
+  </div>
+</section>
+
+<section id="for" class="sec tint">
+  <div class="wrap">
+    <div class="for-block reveal">
+      <span class="pilltag"><span class="ico"><svg viewBox="0 0 32 32"><path d="M16 27S5 20 5 12a6 6 0 0111-3.5A6 6 0 0127 12c0 8-11 15-11 15z"/></svg></span> For Patients</span>
+      <h2>Your medicines, made simple.</h2>
+      <p class="sub">Whether it is blood pressure, sugar or thyroid, Latros keeps every dose in its place and tells you, kindly, when it is time.</p>
+      <div class="cols4">
+        <div><span class="ico"><svg viewBox="0 0 32 32"><rect x="4" y="11" width="24" height="10" rx="5" transform="rotate(-40 16 16)"/><path d="M13 9l10 10"/></svg></span><h3>Only the right drawer opens</h3><p>No sorting, no tiny strips. At dose time the right drawer pops open on its own.</p></div>
+        <div><span class="ico"><svg viewBox="0 0 32 32"><rect x="12" y="4" width="8" height="15" rx="4"/><path d="M8 15a8 8 0 0016 0M16 23v5M11 28h10"/></svg></span><h3>Speaks your language</h3><p>A friendly voice and a glowing light tell you exactly when to take your medicine.</p></div>
+        <div><span class="ico"><svg viewBox="0 0 32 32"><path d="M8 22V14a8 8 0 0116 0v8l2 3H6zM13 28a3 3 0 006 0"/></svg></span><h3>Gentle, never nagging</h3><p>Calm reminders that do not shout. Miss one and the family is told, not you.</p></div>
+        <div><span class="ico"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 9v8M16 21v1"/></svg></span><h3>Help in one press</h3><p>Hold the red SOS button for three seconds and your family is alerted. A hidden cancel button stops false alarms.</p></div>
+      </div>
+    </div>
+    <div class="for-block reveal">
+      <span class="pilltag"><span class="ico"><svg viewBox="0 0 32 32"><circle cx="12" cy="11" r="4"/><circle cx="23" cy="12" r="3"/><path d="M4 26c0-5 4-8 8-8s8 3 8 8M21 19c4 0 7 2 7 7"/></svg></span> For Caregivers</span>
+      <h2>Care from wherever you are.</h2>
+      <p class="sub">You cannot be there all day. Latros lets you stop wondering and start trusting.</p>
+      <div class="cols4">
+        <div><span class="ico"><svg viewBox="0 0 32 32"><path d="M3 16s5-9 13-9 13 9 13 9-5 9-13 9S3 16 3 16z"/><circle cx="16" cy="16" r="4"/></svg></span><h3>See how the day went</h3><p>Check each dose in the care app and know it was taken without making the call.</p></div>
+        <div><span class="ico"><svg viewBox="0 0 32 32"><path d="M8 22V14a8 8 0 0116 0v8l2 3H6zM13 28a3 3 0 006 0"/></svg></span><h3>Told when it matters</h3><p>A missed dose raises an alert to the people you choose.</p></div>
+        <div><span class="ico"><svg viewBox="0 0 32 32"><path d="M5 7h22v15H14l-6 5v-5H5z"/></svg></span><h3>Messages that reach you</h3><p>SOS alerts arrive as an SMS, even when the home has no internet.</p></div>
+        <div><span class="ico"><svg viewBox="0 0 32 32"><circle cx="12" cy="11" r="4"/><circle cx="23" cy="12" r="3"/><path d="M4 26c0-5 4-8 8-8s8 3 8 8M21 19c4 0 7 2 7 7"/></svg></span><h3>The whole family in sync</h3><p>Brothers, sisters and neighbours can all stay informed together.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="peers" class="sec">
+  <div class="wrap peers">
+    <div class="peer-copy">
+      <p class="eyebrow reveal">Elderly peer network</p>
+      <h2 class="reveal">Because loneliness hurts too.</h2>
+      <p class="sub reveal">More than a third of Indian elders say they feel lonely. Latros is more than a dispenser: it connects elders with friendly peers who share the same daily routine.</p>
+      <ul class="peer-list reveal">
+        <li><b>A circle nearby</b>Meet elders in your area who take their medicines on a similar schedule.</li>
+        <li><b>Gentle daily check-ins</b>A friendly good-morning from a peer after a dose is taken.</li>
+        <li><b>Cheer each other on</b>Celebrate steady weeks together, so taking medicine feels shared, not lonely.</li>
+        <li><b>Safe and family-approved</b>Families stay in control of who their parent connects with.</li>
+      </ul>
+      <p class="fine">Source for the loneliness figure: LASI, IIPS (n = 31,902).</p>
+    </div>
+    <div class="peer-art reveal">
+      <div class="shots">
+        <figure class="phone"><img src="peer-league.jpg" alt="Latros care app: today's league showing elders' ranks, points and streaks" loading="lazy"></figure>
+        <figure class="phone low"><img src="peer-moments.jpg" alt="Latros care app: today's moments, friendly posts from peers with likes and waves" loading="lazy"></figure>
+      </div>
+      <p class="fine center">The Latros app: a friendly daily league and shared moments.</p>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="sec tint">
+  <div class="wrap">
+    <p class="eyebrow reveal">Why Latros</p>
+    <h2 class="reveal">More than a beep. A companion that closes the loop.</h2>
+    <div class="why-grid">
+      <div class="tabs reveal" id="tabs" role="tablist">
+        <button class="on" data-view="front" data-act="alarm"><span>01</span>Spring-loaded drawers</button>
+        <button data-view="front" data-act="alarm"><span>02</span>Voice in your language</button>
+        <button data-view="front"><span>03</span>Dose confirmation</button>
+        <button data-view="left"><span>04</span>SOS in one press</button>
+        <button data-view="front"><span>05</span>Works at home, even offline</button>
+        <button data-view="front"><span>06</span>Built for the family</button>
+      </div>
+      <div class="panel reveal" id="panel">
+        <h3 id="pt"></h3>
+        <p id="pd"></p>
+        <ul id="pl"></ul>
+        <button class="btn small see" id="see" type="button">Show it on the 3D model ↑</button>
+      </div>
+    </div>
+    <figure class="single reveal"><img src="prototype-front.jpg" alt="The Latros prototype: a white dispenser with a 4 by 4 grid of drawers and two red SOS buttons" loading="lazy"><figcaption>Our working prototype: 16 spring-loaded drawers, a light above each, and two SOS buttons on the lid.</figcaption></figure>
+  </div>
+</section>
+
+<section id="how" class="sec">
+  <div class="wrap">
+    <p class="eyebrow reveal">How it works</p>
+    <h2 class="reveal">From reminder to reassurance in four steps.</h2>
+    <ol class="steps">
+      <li class="reveal"><span class="n">1</span><h3>Dose time</h3><p>The light above the right drawer glows and a voice says it is time.</p></li>
+      <li class="reveal"><span class="n">2</span><h3>Drawer pops open</h3><p>A spring pushes the drawer out. The elder takes the dose by hand.</p></li>
+      <li class="reveal"><span class="n">3</span><h3>Dose confirmed</h3><p>Latros makes sure the dose was really taken, so the family does not have to wonder.</p></li>
+      <li class="reveal"><span class="n">4</span><h3>Family informed</h3><p>The caregiver app shows it. If a dose is missed or SOS is pressed, an alert goes out.</p></li>
+    </ol>
+    <div class="cta-row center reveal"><button class="btn" data-act="alarm" data-view="front" id="demo">Run the dose demo on the 3D model</button></div>
+  </div>
+</section>
+
+<section id="different" class="sec tint">
+  <div class="wrap">
+    <p class="eyebrow reveal">Why we're different</p>
+    <h2 class="reveal">Others remind. Latros confirms, protects and connects.</h2>
+    <p class="sub reveal">We compared ten features across the dispensers available today. Put the best of them together and four features are still missing. Latros has all ten.</p>
+    <label class="switch reveal"><input type="checkbox" id="gaps"><span></span>Highlight what nobody else offers</label>
+    <div class="table-wrap reveal"><table id="cmp"></table></div>
+    <p class="fine">Others column combines every feature found across the dispensers we reviewed, December 2026.</p>
+  </div>
+</section>
+
+<section id="pricing" class="sec">
+  <div class="wrap">
+    <p class="eyebrow reveal">Plans</p>
+    <h2 class="reveal">Exclusive plans for continuous, connected care.</h2>
+    <p class="sub reveal">Two simple monthly plans. Both include the Latros dispenser. Premium adds more peace of mind for the family.</p>
+    <div class="plan-grid">
+      <div class="member reveal">
+        <h3>Membership benefits</h3>
+        <ul><li>1 Latros pill dispenser with 16 drawers</li><li>Voice and light reminders</li><li>Caregiver app in multiple languages</li><li>No hidden charges</li></ul>
+        <div class="toggle" id="ptog"><button class="on" data-plan="299" data-name="Basic">Basic</button><button data-plan="499" data-name="Premium">Premium</button></div>
+        <p class="from"><span id="pname">Basic</span> plan, starting at</p>
+        <div class="price">Rs <b id="price">299</b><small>per month</small></div>
+        <p class="perday">comes to only Rs <b id="perday">10</b> a day</p>
+        <a class="btn white" href="#contact">Request a demo</a>
+        <p class="fine light">The device is provided on a refundable basis. We explain the terms at your demo.</p>
+      </div>
+      <div class="compare reveal">
+        <div class="cmp-head"><h3>Basic vs Premium</h3>
+          <label class="switch small"><input type="checkbox" id="onlyprem"><span></span>Show only what Premium adds</label></div>
+        <div class="table-wrap"><table id="plans"></table></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="sec tint">
+  <div class="wrap narrow">
+    <p class="eyebrow reveal">FAQs</p>
+    <h2 class="reveal">Good questions.</h2>
+    <details class="reveal"><summary>Is Latros a medical device?</summary><p>No. Latros is a reminder and adherence aid. It does not replace a doctor's advice or a prescription.</p></details>
+    <details class="reveal"><summary>Does it need the internet?</summary><p>No. The care app runs from the device itself, and SOS alerts reach your family as an SMS, so Latros keeps working when the home Wi-Fi does not.</p></details>
+    <details class="reveal"><summary>Which languages does it support?</summary><p>The care app is available in multiple languages, and voice reminders are being built to speak in your language.</p></details>
+    <details class="reveal"><summary>Can we return it if we do not want it any more?</summary><p>Yes. There is no lock-in. We explain the return terms when you request a demo.</p></details>
+    <details class="reveal"><summary>How does it know the dose was taken?</summary><p>Latros has built-in checks that confirm when a dose is taken, so the family is told without anyone having to call. We keep the details of how this works to ourselves.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="cta">
+  <div class="wrap">
+    <h2>No one should forget their medicine, or feel forgotten.</h2>
+    <p>Want to try Latros in your home, pilot it, or partner with us? Talk to the team.</p>
+    <a class="btn white" href="https://www.linkedin.com/in/mohamed-idrees/" target="_blank" rel="noopener">Talk to the team on LinkedIn</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b>LATROS</b><p>A caring companion for every elderly heart.</p><p class="fine">Built by Team Latros, KIT Kalaignar Karunanidhi Institute of Technology, Coimbatore.</p></div>
+    <div><b>Goals we serve</b><p>SDG 3 Good health and well-being<br>SDG 10 Reduced inequalities<br>SDG 9 Industry, innovation and infrastructure</p></div>
+    <div><b>Sources</b><p>
+      <a href="https://www.who.int/news/item/01-07-2003-failure-to-take-prescribed-medicine-for-chronic-diseases-is-a-massive-world-wide-problem" target="_blank" rel="noopener">WHO, Adherence to long-term therapies</a><br>
+      <a href="https://www.pubmed.gov/37465058/" target="_blank" rel="noopener">Udupi study, Patient Pref Adherence 2023</a><br>
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6436260" target="_blank" rel="noopener">Puducherry study, JFMPC 2019</a><br>
+      LASI (IIPS), UNFPA</p></div>
+  </div>
+</footer>
+
+<script src="three.min.js"></script>
+<script src="orbit.js"></script>
+<script src="model.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
